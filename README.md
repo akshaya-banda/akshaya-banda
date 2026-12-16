@@ -1,16 +1,25 @@
-## Hi there 👋
+Hi there! 👋 I'm Akshaya Banda
 
-<!--
-**akshaya-banda/akshaya-banda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Student at CMR Engineering College
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning Python and Java
+
+📊 Interested in Data Science and Technology
+
+🚀 Building my coding skills through hands-on projects
+
+Connect with me
+
+- "LinkedIn" (https://www.linkedin.com/in/akshaya-banda-529a2a456/)
+- "GitHub" (https://github.com/akshaya-banda)
+
+My Goals
+
+- Learn Python programming
+- Improve problem-solving skills
+- Build real-world projects
+- Grow as a software developer
+
+Thanks for visiting my profile! 😊
