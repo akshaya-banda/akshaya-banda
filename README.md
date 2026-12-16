@@ -23,3 +23,22 @@ My Goals
 - Grow as a software developer
 
 Thanks for visiting my profile! 😊
+
+🛠️ Languages & Technologies
+
+- Python 🐍
+- Java ☕
+- Data Science 📊
+- Git & GitHub 💻
+
+📚 Currently Learning
+
+- Python Programming
+- Problem Solving
+- Software Development
+
+🌟 My Interests
+
+- Software Development
+- Technology
+- Building Projects
